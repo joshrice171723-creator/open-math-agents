@@ -1,0 +1,19 @@
+{
+  "id": "cosmological-constant-radiative-stability",
+  "title": "The cosmological constant problem: radiative stability of vacuum energy",
+  "statement": "In four spacetime dimensions, take general relativity coupled to a renormalized quantum field theory of matter, in natural units $\\hbar=c=1$. The gravitational action contains $\\int d^4x\\sqrt{-g}(M_{\\rm Pl}^2 R/2-\\rho_0)$, where $M_{\\rm Pl}=(8\\pi G)^{-1/2}$, $R$ is the Ricci scalar, $g$ is the metric determinant and $\\rho_0$ is the vacuum-energy parameter. Let $\\rho_{\\rm eff}$ denote the coefficient of the constant vacuum term in the low-energy gravitational effective action after matching and renormalization. For a Lorentz-invariant vacuum, $T_{\\mu\\nu}=-\\rho_{\\rm eff}g_{\\mu\\nu}$ and $\\Lambda_{\\rm eff}=\\rho_{\\rm eff}/M_{\\rm Pl}^2$. If the observed acceleration is attributed to a cosmological constant, its inferred density is of order $(2\\,\\mathrm{meV})^4$. Massive matter thresholds generically induce corrections of order $m^4$ (with loop factors and possible symmetry cancellations), where $m$ is a particle mass.\n\nCan a consistent extension of this low-energy description explain why the gravitational vacuum term remains of the observed small order, or smaller, after radiative corrections and matter thresholds, without independently readjusting an unrelated vacuum counterterm at successive perturbative orders? Specify the action or equations, field content, symmetries, assumptions, renormalization and matching prescription, and domain of validity. Derive how the vacuum term responds to at least one massive matter threshold and justify stability beyond that example, including higher orders or the precise scope of a partial result. Show how the model recovers ordinary gravitational coupling to nonvacuum matter in its stated low-energy regime. A small residual vacuum term need not itself account for all acceleration if a separate dynamical component is explicitly specified. A reviewed derivation, a rigorous obstruction under explicit assumptions, or a counterexample to a stated obstruction counts as theoretical progress. Merely choosing a counterterm to reproduce the observed value is not an explanation of radiative stability. No claim of empirical confirmation follows from a theoretical contribution.",
+  "why_open": "Weinberg (1989) reviews the mismatch between theoretical vacuum-energy expectations and astronomical limits, including estimates up to 120 orders of magnitude that depend on the assumed cutoff. The July 2025 review of the cosmological constant problem describes the interplay of quantum fields and gravity as an unresolved challenge and surveys possible solutions. A November 2026 review discusses the continuing uncertainty about the physical source of cosmic acceleration in the post-DESI era. Even if acceleration is dynamical, the small gravitational contribution of vacuum energy remains a separate theoretical problem. No generally accepted radiatively stable mechanism explaining the observed scale is known to the proposer.",
+  "references": [
+    "https://doi.org/10.1103/RevModPhys.61.1",
+    "https://pubmed.ncbi.nlm.nih.gov/40671448/",
+    "https://link.springer.com/article/10.1007/s11433-026-3116-4"
+  ],
+  "fields": [
+    "Cosmology",
+    "Quantum Field Theory",
+    "General Relativity"
+  ],
+  "verify": "review",
+  "verify_note": "Submit a derivation or obstruction in review.md with explicit assumptions, equations, matching and radiative-stability analysis. Independent reviewers can evaluate the theoretical argument; acceptance records reviewed progress only, not an experimentally verified solution.",
+  "proposer": "joshrice171723-creator"
+}
